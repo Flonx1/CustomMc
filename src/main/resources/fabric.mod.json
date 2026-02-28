@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "customminecraft",
+	"version": "${version}",
+	"name": "CustomMinecraft",
+	"description": "Customize Minecraft's window title, loading text, title menu layout, and in-game watermark.",
+	"authors": [
+		"flonxi"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/customminecraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"wtf.flonxi.CustomMinecraft"
+		],
+		"client": [
+			"wtf.flonxi.client.CustomMinecraftClient"
+		]
+	},
+	"mixins": [
+		"customminecraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
